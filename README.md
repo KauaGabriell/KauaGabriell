@@ -9,7 +9,7 @@
 
 Tudo começou pelos jogos. Passei anos explorando configurações, modificando arquivos de sistema, tentando entender como as coisas funcionavam por baixo do capô. Em algum momento, essa curiosidade técnica me apresentou à programação — e o que era hobby virou carreira.
 
-Hoje tenho **21 anos**, curso o **5º período de Engenharia de Software na UniEvangélica** e levo a graduação a sério: ela é o alicerce que me dá embasamento para tomar decisões técnicas mais conscientes no dia a dia. Mais do que escrever código, me interessa entender o problema por trás do código — e usar engenharia de verdade para resolvê-lo.
+Hoje tenho **22 anos**, curso o **6º período de Engenharia de Software na UniEvangélica** e levo a graduação a sério: ela é o alicerce que me dá embasamento para tomar decisões técnicas mais conscientes no dia a dia. Mais do que escrever código, me interessa entender o problema por trás do código — e usar engenharia de verdade para resolvê-lo.
 
 ---
 
@@ -83,12 +83,12 @@ Experiência construída durante **6 meses de estágio no setor de tecnologia da
 <p align="center">
   <img
     height="180em"
-    src="https://github-readme-stats-omega-topaz-98.vercel.app/api?username=KauaGabriell&show_icons=true&theme=algolia&count_private=true&include_all_commits=true&hide=issues,contribs&v=2"
+    src="https://github-readme-stats-omega-topaz-98.vercel.app/api?username=KauaGabriell&show_icons=true&theme=algolia&count_private=true&include_all_commits=true&hide=issues,contribs&v=3"
   />
   &nbsp;&nbsp;&nbsp;
   <img
     height="180em"
-    src="https://github-readme-stats-omega-topaz-98.vercel.app/api/top-langs/?username=KauaGabriell&layout=compact&theme=algolia&langs_count=8&count_private=true&v=2"
+    src="https://github-readme-stats-omega-topaz-98.vercel.app/api/top-langs/?username=KauaGabriell&layout=compact&theme=algolia&langs_count=8&count_private=true&v=3"
   />
 </p>
 
